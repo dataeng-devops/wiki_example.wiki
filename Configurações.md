@@ -17,3 +17,6 @@ O repositório é dividido em 3 ambientes descritos abaixo.
 
 ## Tutorial
 Esse é um tutorial para configuração dos ambientes.
+
+1. Passo 1
+2. Passo 2
