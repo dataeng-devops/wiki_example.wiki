@@ -14,3 +14,6 @@ O repositório é dividido em 3 ambientes descritos abaixo.
 
 ### config-pdi-prod
 É o ambiente produtivo com as releases estáveis.
+
+## Tutorial
+Esse é um tutorial para configuração dos ambientes.
