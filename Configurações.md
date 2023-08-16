@@ -1,4 +1,4 @@
-# Configurações do projeto dw_souenergy_validacao
+# dw_souenergy_validacao
 Aqui estão contidas as configurações de ambiente do projeto dw_sou_energy_validacao.
 
 Esse repositório é uma dependência do repositório dw_souenergy_validacao.
