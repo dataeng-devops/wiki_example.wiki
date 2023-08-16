@@ -1,6 +1,3 @@
-# Tasks de ingestão de dados
-As tasks utilizadas em data_ingestion do workload w01-estrela_vendas são descritas abaixo.
-
 ## tsk-data_ingestion-admin_user
 
 ### Descrição
